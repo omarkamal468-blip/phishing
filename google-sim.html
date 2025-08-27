@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل الدخول - حساب Google</title>
+  <style>
+    body { font-family: 'Roboto', Arial, sans-serif; background: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; }
+    .box { background: #fff; padding: 40px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.2); width: 360px; text-align: center; }
+    .logo { margin-bottom: 20px; }
+    input { width: 90%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; font-size: 14px; }
+    button { background: #1a73e8; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-size: 14px; }
+    button:hover { background: #1669c1; }
+    .note { font-size: 13px; color: #666; margin-top: 20px; }
+    .footer { font-size: 11px; color: #999; margin-top: 15px; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div class="logo">
+      <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_74x24dp.png" alt="Google Logo">
+    </div>
+    <h2 style="font-weight: normal; margin-bottom: 20px;">تسجيل الدخول</h2>
+    <form onsubmit="showMessage(event)">
+      <input type="email" placeholder="البريد الإلكتروني أو رقم الهاتف" required><br>
+      <input type="password" placeholder="كلمة المرور" required><br>
+      <button type="submit">التالي</button>
+    </form>
+    <p class="note">⚠️ ملاحظة: هذه تجربة توعوية فقط – لا تدخل بيانات حقيقية.</p>
+    <div class="footer">© 2025 Google Simulation - Awareness Training</div>
+  </div>
+
+  <script>
+    function showMessage(e) {
+      e.preventDefault();
+      document.querySelector('.box').innerHTML = `
+        <h2>📢 تجربة توعوية ناجحة</h2>
+        <p>هذا كان اختبار توعوي لمحاكاة هجمات التصيّد الإلكتروني.<br>
+        الهدف: رفع الوعي قبل الضغط على أي رابط مشبوه.</p>
+        <p style="color: green; font-weight: bold;">خليك دايمًا حذر 👍</p>
+      `;
+    }
+  </script>
+</body>
+</html>
